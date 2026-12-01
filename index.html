@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberNexus AI - Next-Gen Autonomous Intelligence</title>
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar container">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon"><i class="fa-solid fa-atom fa-spin"></i></span>
+        <span class="logo-text">Cyber<span>Nexus</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#models" class="active">Models</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#playground">Playground</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#playground" class="btn btn-ghost">Sign In</a>
+        <a href="#pricing" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Deploy Agent</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <canvas id="particleCanvas"></canvas>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">CyberNexus Engine v4.8 Released • Sub-10ms Latency</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+      <h1 class="hero-title">Autonomous AI Agents For The <span>Quantum Age</span></h1>
+      <p class="hero-subtitle">
+        Deploy ultra-scalable multi-agent swarms with self-healing neural weights, real-time edge synthesis, and zero-trust verification.
+      </p>
+      
+      <div class="hero-buttons">
+        <a href="#playground" class="btn btn-primary btn-large">
+          <i class="fa-solid fa-terminal"></i> Try Live Console
+        </a>
+        <a href="#architecture" class="btn btn-glass btn-large">
+          <i class="fa-solid fa-microchip"></i> Explore Architecture
+        </a>
+      </div>
+
+      <!-- Live Metrics Ribbon -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <h3 class="counter" data-target="99.99">99.99%</h3>
+          <p>Uptime SLA</p>
+        </div>
+        <div class="metric-card">
+          <h3 class="counter" data-target="14.8">14.8M</h3>
+          <p>Active Swarms</p>
+        </div>
+        <div class="metric-card">
+          <h3 class="counter" data-target="8.4">8.4ms</h3>
+          <p>Median Latency</p>
+        </div>
+        <div class="metric-card">
+          <h3 class="counter" data-target="180">180+</h3>
+          <p>Global Edge Nodes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Playground Section -->
+  <section class="playground-section" id="playground">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Preview</span>
+        <h2>Code The Future With One Function</h2>
+        <p>Direct API integration across your favorite high-performance languages.</p>
+      </div>
+
+      <div class="code-editor-box">
+        <div class="editor-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="lang-tabs" id="langTabs">
+            <button class="lang-tab active" data-lang="python">Python</button>
+            <button class="lang-tab" data-lang="typescript">TypeScript</button>
+            <button class="lang-tab" data-lang="rust">Rust</button>
+          </div>
+          <button class="copy-btn" id="copyBtn"><i class="fa-regular fa-copy"></i> Copy</button>
+        </div>
+        <pre class="editor-body"><code id="codeDisplay"></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="features-section" id="models">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Capabilities</span>
+        <h2>Built for Hyper-Scale Autonomy</h2>
+        <p>Engineered from silicon to API for mission-critical production loads.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Dynamic Swarm Orchestration</h3>
+          <p>Decompose complex objectives into cooperative multi-agent tasks with real-time consensus protocol.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Zero-Trust Sandboxing</h3>
+          <p>Military-grade isolated micro-VMs ensure safe execution of generated scripts and external tool calls.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+          <h3>Sub-10ms Inference</h3>
+          <p>Global distributed model sharding across Tier-4 datacenters delivers unmatched response times.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>Episodic Vector Memory</h3>
+          <p>Infinite context window memory retrieval powered by hybrid HNSW graphs and semantic reranking.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Self-Tuning LoRA Adapters</h3>
+          <p>Continuous online learning dynamically adjusts weight matrices based on task feedback loops.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-code-merge"></i></div>
+          <h3>Native Tool Integration</h3>
+          <p>Seamlessly bind Python interpreters, SQL databases, GitHub APIs, and custom REST webhooks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Pricing Section -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Flexible Deployment</span>
+        <h2>Transparent Compute Pricing</h2>
+        <p>Pay only for execution cycles. Scale seamlessly from prototype to enterprise cluster.</p>
+      </div>
+
+      <div class="billing-toggle-container">
+        <span>Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billingToggle">
+          <span class="slider"></span>
+        </label>
+        <span>Annual <span class="discount-badge">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Developer</h3>
+          <p class="plan-desc">For indie builders and prototype validation.</p>
+          <div class="price-val"><span class="currency">$</span><span class="amount" data-monthly="0" data-annual="0">0</span><span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> 5 Active Agents</li>
+            <li><i class="fa-solid fa-check"></i> 100K Tokens/day</li>
+            <li><i class="fa-solid fa-check"></i> Shared GPU cluster</li>
+            <li><i class="fa-solid fa-check"></i> Community Support</li>
+          </ul>
+          <a href="#" class="btn btn-glass btn-block">Start Free</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="featured-badge">MOST POPULAR</div>
+          <h3>Pro Engine</h3>
+          <p class="plan-desc">For growing startups and production agents.</p>
+          <div class="price-val"><span class="currency">$</span><span class="amount" data-monthly="79" data-annual="63">79</span><span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> 50 Active Swarms</li>
+            <li><i class="fa-solid fa-check"></i> 25M Tokens/month</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated Edge TPU</li>
+            <li><i class="fa-solid fa-check"></i> Zero-Retention SLA</li>
+            <li><i class="fa-solid fa-check"></i> 24/7 Priority Channel</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Deploy Pro</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Sovereign</h3>
+          <p class="plan-desc">For high-security enterprise enterprises.</p>
+          <div class="price-val"><span class="currency">$</span><span class="amount" data-monthly="349" data-annual="279">349</span><span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited Swarms</li>
+            <li><i class="fa-solid fa-check"></i> Custom Fine-Tuning</li>
+            <li><i class="fa-solid fa-check"></i> On-Premise Air-Gapped</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated Solutions Architect</li>
+          </ul>
+          <a href="#" class="btn btn-glass btn-block">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section class="faq-section" id="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <span class="section-tag">Knowledge Base</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>How does CyberNexus compare to standard LLM endpoints?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-content">
+            <p>CyberNexus is an autonomous agent operating system, not just a raw completion endpoint. It natively manages execution planning, memory recursion, external tool execution, and error self-correction in real-time.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Is my proprietary code and data kept private?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-content">
+            <p>Yes. All inference runs in confidential computing enclaves with zero training data retention. Enterprise customers can also deploy fully air-gapped on-premise clusters.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Can I hook up custom private internal APIs?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-content">
+            <p>Our OpenAPI 3.1 parser allows you to turn any REST, GraphQL, or gRPC endpoint into an autonomous tool callable by your agents with full permission scopes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modern Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">
+          <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+          <span class="logo-text">Cyber<span>Nexus</span></span>
+        </a>
+        <p>The sovereign autonomous intelligence infrastructure for high-velocity software engineering.</p>
+        <div class="system-status">
+          <span class="status-indicator"></span> All Systems Operational
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#">Agent Runtime</a></li>
+          <li><a href="#">Memory Mesh</a></li>
+          <li><a href="#">Security Sandboxes</a></li>
+          <li><a href="#">Benchmarking</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">API Documentation</a></li>
+          <li><a href="#">SDK Repositories</a></li>
+          <li><a href="#">Research Papers</a></li>
+          <li><a href="#">Discord Community</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About CyberNexus</a></li>
+          <li><a href="#">Security & Privacy</a></li>
+          <li><a href="#">Careers (We're Hiring)</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 CyberNexus AI Corp. Built for mission-critical autonomy.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-discord"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
